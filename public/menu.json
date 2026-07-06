@@ -1,0 +1,836 @@
+{
+  "categories": [
+    {
+      "id": "entradas",
+      "name": "Entradas",
+      "description": "Entradas marinas frescas y tradicionales para iniciar la comida, con preparaciones a la chalaca, causas y tiraditos.",
+      "image": "https://images.unsplash.com/photo-1541014741259-df5290db5785?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "ceviches",
+      "name": "Ceviches",
+      "description": "Ceviches frescos de pescado y mariscos, con opciones clásicas, mixtas, de trucha, corvina, pulpo y leche de tigre.",
+      "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "arroces",
+      "name": "Arroces",
+      "description": "Platos marinos a base de arroz, chaufa y picante de mariscos, orientados a porciones contundentes.",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "chicharrones",
+      "name": "Chicharrones",
+      "description": "Frituras marinas crocantes de pescado, pulpo, camarón, langostino, calamar y lapas, pensadas como platos principales o para compartir.",
+      "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "duos-marinos",
+      "name": "Dúos Marinos",
+      "description": "Combinaciones de dos platos marinos, ideales para probar ceviche, chicharrones, arroces y chaufa en una sola presentación.",
+      "image": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "trios-marinos",
+      "name": "Tríos Marinos",
+      "description": "Combinaciones marinas de tres opciones, orientadas a platos abundantes y de mayor variedad.",
+      "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "sudados-y-parihuela",
+      "name": "Sudados y Parihuela",
+      "description": "Sopas y preparaciones calientes marinas como sudado, parihuela, chilcano y chupe.",
+      "image": "https://images.unsplash.com/photo-1547928576-a4a33237ecd3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "fuentes",
+      "name": "Fuentes del Oasis",
+      "description": "Fuentes marinas para compartir, pensadas para grupos, familias o consumo abundante.",
+      "image": "https://images.unsplash.com/photo-1551248429-40975aa4de74?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "filetes-y-temporada",
+      "name": "Filetes y Temporada",
+      "description": "Filetes y pescados disponibles según temporada, servidos fritos o a la plancha.",
+      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "extras",
+      "name": "Extras",
+      "description": "Platos adicionales no necesariamente marinos, útiles para acompañar o ampliar la oferta del restaurante.",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "fin-de-semana",
+      "name": "Sábados / Domingos",
+      "description": "Especiales de fin de semana, con platos criollos contundentes.",
+      "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "guarniciones",
+      "name": "Guarniciones",
+      "description": "Acompañamientos básicos para completar platos marinos, filetes y extras.",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "description": "Bebidas naturales en presentación de litro, ideales para acompañar platos marinos.",
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "gaseosas",
+      "name": "Gaseosas",
+      "description": "Gaseosas personales y familiares en distintas presentaciones.",
+      "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "cervezas",
+      "name": "Cervezas",
+      "description": "Cervezas nacionales y comerciales para acompañar platos marinos.",
+      "image": "https://images.unsplash.com/photo-1600788886242-5c96aabe3757?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "items": [
+    {
+      "id": "ent_1",
+      "category": "entradas",
+      "name": "Sarza de Marisco",
+      "description": "Preparación marina tipo sarza con mariscos.",
+      "price": 18.00,
+      "image": "",
+      "labels": ["Fresco"],
+      "available": true
+    },
+    {
+      "id": "ent_2",
+      "category": "entradas",
+      "name": "Choritos a la Chalaca",
+      "description": "Choritos preparados a la chalaca con cebolla, limón y ají.",
+      "price": 16.00,
+      "image": "",
+      "labels": ["Popular", "Clásico"],
+      "available": true
+    },
+    {
+      "id": "ent_3",
+      "category": "entradas",
+      "name": "Marisco a la Chalaca",
+      "description": "Mariscos servidos a la chalaca.",
+      "price": 16.00,
+      "image": "",
+      "labels": ["Clásico"],
+      "available": true
+    },
+    {
+      "id": "ent_4",
+      "category": "entradas",
+      "name": "Causa Acevichada",
+      "description": "Causa con estilo acevichado.",
+      "price": 18.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "ent_5",
+      "category": "entradas",
+      "name": "Causa al Olivo",
+      "description": "Causa con salsa al olivo.",
+      "price": -1,
+      "image": "",
+      "labels": ["Especialidad"],
+      "available": true
+    },
+    {
+      "id": "ent_6",
+      "category": "entradas",
+      "name": "Tiradito en Ají Amarillo",
+      "description": "Tiradito marino en salsa de ají amarillo.",
+      "price": 20.00,
+      "image": "",
+      "labels": ["Picante"],
+      "available": true
+    },
+    {
+      "id": "cev_1",
+      "category": "ceviches",
+      "name": "Ceviche del Pacífico",
+      "description": "Ceviche representativo de la casa con sabor marino tradicional.",
+      "price": 25.00,
+      "image": "",
+      "labels": ["Recomendado", "Especialidad"],
+      "available": true
+    },
+    {
+      "id": "cev_2",
+      "category": "ceviches",
+      "name": "Ceviche Clásico",
+      "description": "Ceviche tradicional de pescado con limón, cebolla y ají.",
+      "price": 26.00,
+      "image": "",
+      "labels": ["Popular", "Picante"],
+      "available": true
+    },
+    {
+      "id": "cev_3",
+      "category": "ceviches",
+      "name": "Ceviche Mixto",
+      "description": "Ceviche con pescado y mariscos.",
+      "price": 25.00,
+      "image": "",
+      "labels": ["Clásico"],
+      "available": true
+    },
+    {
+      "id": "cev_4",
+      "category": "ceviches",
+      "name": "Ceviche de Trucha",
+      "description": "Ceviche preparado con trucha fresca.",
+      "price": -1,
+      "image": "",
+      "labels": ["Fresco"],
+      "available": true
+    },
+    {
+      "id": "cev_5",
+      "category": "ceviches",
+      "name": "Ceviche de Corvina",
+      "description": "Ceviche preparado con corvina.",
+      "price": -1,
+      "image": "",
+      "labels": ["Fresco"],
+      "available": true
+    },
+    {
+      "id": "cev_6",
+      "category": "ceviches",
+      "name": "Ceviche de Pulpo",
+      "description": "Ceviche preparado con pulpo.",
+      "price": -1,
+      "image": "",
+      "labels": ["Especialidad"],
+      "available": true
+    },
+    {
+      "id": "cev_7",
+      "category": "ceviches",
+      "name": "Cevichop",
+      "description": "Versión especial de ceviche de la casa.",
+      "price": 16.00,
+      "image": "",
+      "labels": ["Novedad"],
+      "available": true
+    },
+    {
+      "id": "cev_8",
+      "category": "ceviches",
+      "name": "Leche de Trigre",
+      "description": "Leche de tigre marina, sabor concentrado.",
+      "price": 10.00,
+      "image": "",
+      "labels": ["Popular", "Picante"],
+      "available": true
+    },
+    {
+      "id": "arr_1",
+      "category": "arroces",
+      "name": "Arroz con Marisco",
+      "description": "Arroz preparado con mariscos y especias marinas.",
+      "price": 23.00,
+      "image": "",
+      "labels": ["Popular", "Contundente"],
+      "available": true
+    },
+    {
+      "id": "arr_2",
+      "category": "arroces",
+      "name": "Chaufa de Marisco",
+      "description": "Arroz chaufa salteado con mariscos.",
+      "price": 23.00,
+      "image": "",
+      "labels": ["Contundente"],
+      "available": true
+    },
+    {
+      "id": "arr_3",
+      "category": "arroces",
+      "name": "Chaufa de Pescado",
+      "description": "Arroz chaufa salteado con trozos de pescado frito.",
+      "price": 22.00,
+      "image": "",
+      "labels": ["Contundente"],
+      "available": true
+    },
+    {
+      "id": "arr_4",
+      "category": "arroces",
+      "name": "Picante de Marisco",
+      "description": "Picante de mariscos de estilo tradicional y cremoso.",
+      "price": 25.00,
+      "image": "",
+      "labels": ["Picante"],
+      "available": true
+    },
+    {
+      "id": "chi_1",
+      "category": "chicharrones",
+      "name": "Chicharrón de Pescado",
+      "description": "Trozos de pescado fritos y crocantes, acompañados de yucas fritas y salsa criolla.",
+      "price": 23.00,
+      "image": "",
+      "labels": ["Popular", "Crocante"],
+      "available": true
+    },
+    {
+      "id": "chi_2",
+      "category": "chicharrones",
+      "name": "Chicharrón de Pulpo",
+      "description": "Chicharrón de pulpo dorado y crujiente.",
+      "price": 28.00,
+      "image": "",
+      "labels": ["Especialidad"],
+      "available": true
+    },
+    {
+      "id": "chi_3",
+      "category": "chicharrones",
+      "name": "Chicharrón de Camarón",
+      "description": "Chicharrón crujiente preparado con camarón de temporada.",
+      "price": -1,
+      "image": "",
+      "labels": ["Crocante"],
+      "available": true
+    },
+    {
+      "id": "chi_4",
+      "category": "chicharrones",
+      "name": "Chicharrón de Langostino",
+      "description": "Chicharrón crujiente preparado con langostinos.",
+      "price": -1,
+      "image": "",
+      "labels": ["Crocante"],
+      "available": true
+    },
+    {
+      "id": "chi_5",
+      "category": "chicharrones",
+      "name": "Chicharrón de Calamar",
+      "description": "Chicharrón preparado con calamar fresco.",
+      "price": 28.00,
+      "image": "",
+      "labels": ["Crocante"],
+      "available": true
+    },
+    {
+      "id": "chi_6",
+      "category": "chicharrones",
+      "name": "Lapas Arrebazadas",
+      "description": "Lapas arrebozadas doraditas y sazonadas.",
+      "price": -1,
+      "image": "",
+      "labels": ["Especialidad"],
+      "available": true
+    },
+    {
+      "id": "duo_1",
+      "category": "duos-marinos",
+      "name": "Ceviche de Pescado + Chicharrón de Pescado",
+      "description": "Dúo marino clásico con ceviche de pescado y chicharrón de pescado.",
+      "price": 26.00,
+      "image": "",
+      "labels": ["Popular", "Recomendado"],
+      "available": true
+    },
+    {
+      "id": "duo_2",
+      "category": "duos-marinos",
+      "name": "Ceviche de Pescado + Chicharrón Mixto",
+      "description": "Dúo marino con ceviche de pescado y chicharrón mixto.",
+      "price": 28.00,
+      "image": "",
+      "labels": ["Especialidad"],
+      "available": true
+    },
+    {
+      "id": "duo_3",
+      "category": "duos-marinos",
+      "name": "Ceviche de Pescado + Arroz con Mariscos",
+      "description": "Dúo marino con ceviche de pescado y arroz con mariscos.",
+      "price": 26.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "duo_4",
+      "category": "duos-marinos",
+      "name": "Ceviche de Pescado + Chaufa de Mariscos",
+      "description": "Dúo marino con ceviche de pescado y chaufa de mariscos.",
+      "price": 26.00,
+      "image": "",
+      "labels": ["Fusión"],
+      "available": true
+    },
+    {
+      "id": "duo_5",
+      "category": "duos-marinos",
+      "name": "Arroz con Mariscos + Chicharrón de Pescado",
+      "description": "Dúo marino caliente con arroz con mariscos y chicharrón de pescado.",
+      "price": 26.00,
+      "image": "",
+      "labels": ["Caliente"],
+      "available": true
+    },
+    {
+      "id": "tri_1",
+      "category": "trios-marinos",
+      "name": "Trío de Pescado",
+      "description": "Trío marino clásico basado en pescado fresco.",
+      "price": 30.00,
+      "image": "",
+      "labels": ["Popular", "Abundante"],
+      "available": true
+    },
+    {
+      "id": "tri_2",
+      "category": "trios-marinos",
+      "name": "Trío Mixto",
+      "description": "Trío marino mixto con generosas combinaciones de pescado y mariscos.",
+      "price": 32.00,
+      "image": "",
+      "labels": ["Recomendado", "Abundante"],
+      "available": true
+    },
+    {
+      "id": "tri_3",
+      "category": "trios-marinos",
+      "name": "Trío Pulpo",
+      "description": "Trío marino con pulpo como protagonista.",
+      "price": -1,
+      "image": "",
+      "labels": ["Especialidad"],
+      "available": true
+    },
+    {
+      "id": "tri_4",
+      "category": "trios-marinos",
+      "name": "Trío de Lapas Arrebazadas",
+      "description": "Trío con lapas arrebozadas como plato destacado.",
+      "price": -1,
+      "image": "",
+      "labels": ["Especialidad"],
+      "available": true
+    },
+    {
+      "id": "tri_5",
+      "category": "trios-marinos",
+      "name": "Trío Frío",
+      "description": "Trío frío con especialidades frescas.",
+      "price": 30.00,
+      "image": "",
+      "labels": ["Fresco"],
+      "available": true
+    },
+    {
+      "id": "sud_1",
+      "category": "sudados-y-parihuela",
+      "name": "Sudado de Trucha",
+      "description": "Sudado preparado con trucha fresca, sazonado al punto.",
+      "price": 22.00,
+      "image": "",
+      "labels": ["Caliente"],
+      "available": true
+    },
+    {
+      "id": "sud_2",
+      "category": "sudados-y-parihuela",
+      "name": "Parihuela del Pacífico",
+      "description": "Parihuela marina concentrada y contundente, especialidad de la casa.",
+      "price": 30.00,
+      "image": "",
+      "labels": ["Recomendado", "Caliente"],
+      "available": true
+    },
+    {
+      "id": "sud_3",
+      "category": "sudados-y-parihuela",
+      "name": "Chilcano Especial",
+      "description": "Chilcano especial de pescado concentrado con limón y cebollita.",
+      "price": 12.00,
+      "image": "",
+      "labels": ["Clásico"],
+      "available": true
+    },
+    {
+      "id": "sud_4",
+      "category": "sudados-y-parihuela",
+      "name": "Chupe de Camarón",
+      "description": "Chupe tradicional arequipeño de camarón.",
+      "price": -1,
+      "image": "",
+      "labels": ["Especialidad"],
+      "available": true
+    },
+    {
+      "id": "fue_1",
+      "category": "fuentes",
+      "name": "Fuente Personal",
+      "description": "Fuente marina personal para satisfacer antojos abundantes.",
+      "price": 45.00,
+      "image": "",
+      "labels": ["Abundante"],
+      "available": true
+    },
+    {
+      "id": "fue_2",
+      "category": "fuentes",
+      "name": "Media Fuente",
+      "description": "Media fuente marina ideal para compartir entre dos.",
+      "price": 65.00,
+      "image": "",
+      "labels": ["Compartir"],
+      "available": true
+    },
+    {
+      "id": "fue_3",
+      "category": "fuentes",
+      "name": "Fuente Familia",
+      "description": "Fuente familiar marina abundante para toda la mesa.",
+      "price": 90.00,
+      "image": "",
+      "labels": ["Familiar", "Compartir"],
+      "available": true
+    },
+    {
+      "id": "fue_4",
+      "category": "fuentes",
+      "name": "Americano de Marisco",
+      "description": "Plato/Fuente americana cargada con mariscos seleccionados.",
+      "price": 50.00,
+      "image": "",
+      "labels": ["Contundente"],
+      "available": true
+    },
+    {
+      "id": "fil_1",
+      "category": "filetes-y-temporada",
+      "name": "Filete Frito",
+      "description": "Filete de pescado frito servido con guarnición.",
+      "price": 28.00,
+      "image": "",
+      "labels": ["Clásico"],
+      "available": true
+    },
+    {
+      "id": "fil_2",
+      "category": "filetes-y-temporada",
+      "name": "Filete a la Plancha",
+      "description": "Filete de pescado preparado a la plancha, saludable y sabroso.",
+      "price": 28.00,
+      "image": "",
+      "labels": ["Saludable"],
+      "available": true
+    },
+    {
+      "id": "fil_3",
+      "category": "filetes-y-temporada",
+      "name": "Trucha Frita",
+      "description": "Trucha fresca frita al punto crocante.",
+      "price": 22.00,
+      "image": "",
+      "labels": ["Popular"],
+      "available": true
+    },
+    {
+      "id": "fil_4",
+      "category": "filetes-y-temporada",
+      "name": "Chita",
+      "description": "Pescado de temporada tipo chita frito entero.",
+      "price": -1,
+      "image": "",
+      "labels": ["Temporada"],
+      "available": true
+    },
+    {
+      "id": "fil_5",
+      "category": "filetes-y-temporada",
+      "name": "Lenguado",
+      "description": "Pescado de temporada tipo lenguado fino.",
+      "price": 28.00,
+      "image": "",
+      "labels": ["Temporada"],
+      "available": true
+    },
+    {
+      "id": "ext_1",
+      "category": "extras",
+      "name": "Chaufa de Pollo",
+      "description": "Arroz chaufa con trozos de pollo salteados al wok.",
+      "price": 20.00,
+      "image": "",
+      "labels": ["Pollo"],
+      "available": true
+    },
+    {
+      "id": "ext_2",
+      "category": "extras",
+      "name": "Chicharrón de Pollo",
+      "description": "Chicharrón preparado con crocantes trozos de pollo.",
+      "price": 20.00,
+      "image": "",
+      "labels": ["Crocante", "Pollo"],
+      "available": true
+    },
+    {
+      "id": "ext_3",
+      "category": "extras",
+      "name": "Milanesa de Pollo",
+      "description": "Milanesa de pollo doradita con guarnición.",
+      "price": 20.00,
+      "image": "",
+      "labels": ["Pollo"],
+      "available": true
+    },
+    {
+      "id": "ext_4",
+      "category": "extras",
+      "name": "Pollo a la Plancha",
+      "description": "Pechuga de pollo preparada a la plancha.",
+      "price": 20.00,
+      "image": "",
+      "labels": ["Saludable", "Pollo"],
+      "available": true
+    },
+    {
+      "id": "ext_5",
+      "category": "extras",
+      "name": "Saltado de Pollo",
+      "description": "Saltado jugoso de pollo al estilo criollo.",
+      "price": 20.00,
+      "image": "",
+      "labels": ["Criollo", "Pollo"],
+      "available": true
+    },
+    {
+      "id": "ext_6",
+      "category": "extras",
+      "name": "Lomo Saltado",
+      "description": "Lomo saltado tradicional de carne con cebollas, tomates y papas.",
+      "price": 22.00,
+      "image": "",
+      "labels": ["Popular", "Criollo"],
+      "available": true
+    },
+    {
+      "id": "ext_7",
+      "category": "extras",
+      "name": "Bisteck a lo Pobre",
+      "description": "Bisteck a lo pobre con plátano frito, huevo, papas y arroz.",
+      "price": 22.00,
+      "image": "",
+      "labels": ["Contundente", "Criollo"],
+      "available": true
+    },
+    {
+      "id": "fds_1",
+      "category": "fin-de-semana",
+      "name": "Chicharrón de Chancho",
+      "description": "Chicharrón de chancho crocante con camote y salsa criolla.",
+      "price": -1,
+      "image": "",
+      "labels": ["Fin de Semana", "Criollo"],
+      "available": true
+    },
+    {
+      "id": "fds_2",
+      "category": "fin-de-semana",
+      "name": "Cuy Chactado",
+      "description": "Tradicional cuy chactado crujiente al estilo del sur.",
+      "price": -1,
+      "image": "",
+      "labels": ["Fin de Semana", "Especialidad"],
+      "available": true
+    },
+    {
+      "id": "gua_1",
+      "category": "guarniciones",
+      "name": "Arroz Blanco",
+      "description": "Porción de arroz blanco graneado.",
+      "price": 5.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "gua_2",
+      "category": "guarniciones",
+      "name": "Ensalada Personal",
+      "description": "Porción personal de ensalada fresca del día.",
+      "price": 3.00,
+      "image": "",
+      "labels": ["Saludable"],
+      "available": true
+    },
+    {
+      "id": "gua_3",
+      "category": "guarniciones",
+      "name": "Porción de Papas",
+      "description": "Porción de papas fritas doraditas.",
+      "price": 5.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "beb_1",
+      "category": "bebidas",
+      "name": "Limonada",
+      "description": "Bebida natural de limón fresquito, presentación de 1 litro.",
+      "price": 10.00,
+      "image": "",
+      "labels": ["Fresco", "Natural"],
+      "available": true
+    },
+    {
+      "id": "beb_2",
+      "category": "bebidas",
+      "name": "Maracuyá",
+      "description": "Bebida natural de maracuyá, presentación de 1 litro.",
+      "price": 10.00,
+      "image": "",
+      "labels": ["Fresco", "Natural"],
+      "available": true
+    },
+    {
+      "id": "beb_3",
+      "category": "bebidas",
+      "name": "Chicha Morada",
+      "description": "Bebida tradicional de maíz morado hervido con piña y especias, presentación de 1 litro.",
+      "price": 10.00,
+      "image": "",
+      "labels": ["Popular", "Natural"],
+      "available": true
+    },
+    {
+      "id": "beb_4",
+      "category": "bebidas",
+      "name": "Aguaymanto",
+      "description": "Bebida natural refrescante de aguaymanto por litro.",
+      "price": -1,
+      "image": "",
+      "labels": ["Natural"],
+      "available": true
+    },
+    {
+      "id": "gas_1",
+      "category": "gaseosas",
+      "name": "Inka / Coca Cola Personal",
+      "description": "Gaseosa personal Inka Kola o Coca-Cola en botella helada.",
+      "price": 1.50,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "gas_2",
+      "category": "gaseosas",
+      "name": "Inka / Coca Cola 400 ml",
+      "description": "Gaseosa Inka Kola o Coca-Cola de 400 ml heladita.",
+      "price": 2.50,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "gas_3",
+      "category": "gaseosas",
+      "name": "Inka / Coca Cola 1 LT",
+      "description": "Gaseosa Inka Kola o Coca-Cola de 1 litro para compartir.",
+      "price": 7.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "gas_4",
+      "category": "gaseosas",
+      "name": "Inka / Coca Cola 1.5 LT",
+      "description": "Gaseosa Inka Kola o Coca-Cola de 1.5 litros.",
+      "price": -1,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "gas_5",
+      "category": "gaseosas",
+      "name": "Inka / Coca Cola 2.5 LT",
+      "description": "Gaseosa Inka Kola o Coca-Cola de 2.5 litros familiar.",
+      "price": 10.00,
+      "image": "",
+      "labels": [],
+      "available": true
+    },
+    {
+      "id": "gas_6",
+      "category": "gaseosas",
+      "name": "Escosesa 600 ml",
+      "description": "Gaseosa Escosesa tradicional de 600 ml.",
+      "price": 2.70,
+      "image": "",
+      "labels": ["Local"],
+      "available": true
+    },
+    {
+      "id": "gas_7",
+      "category": "gaseosas",
+      "name": "Escosesa 1.5 LT",
+      "description": "Gaseosa Escosesa tradicional de 1.5 litros.",
+      "price": 9.50,
+      "image": "",
+      "labels": ["Local"],
+      "available": true
+    },
+    {
+      "id": "cer_1",
+      "category": "cervezas",
+      "name": "Pilsen",
+      "description": "Cerveza Pilsen Callao bien helada.",
+      "price": 9.00,
+      "image": "",
+      "labels": ["Helada"],
+      "available": true
+    },
+    {
+      "id": "cer_2",
+      "category": "cervezas",
+      "name": "Cusqueña / Negra",
+      "description": "Cerveza Cusqueña tradicional o cerveza negra premium.",
+      "price": 10.00,
+      "image": "",
+      "labels": ["Helada", "Premium"],
+      "available": true
+    },
+    {
+      "id": "cer_3",
+      "category": "cervezas",
+      "name": "Arequipeña",
+      "description": "Cerveza Arequipeña, sabor de tradición local.",
+      "price": 9.00,
+      "image": "",
+      "labels": ["Helada", "Local"],
+      "available": true
+    },
+    {
+      "id": "cer_4",
+      "category": "cervezas",
+      "name": "Corona",
+      "description": "Cerveza Corona importada.",
+      "price": -1,
+      "image": "",
+      "labels": ["Importada"],
+      "available": true
+    }
+  ]
+}
