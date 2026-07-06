@@ -7,9 +7,9 @@ import type { MenuConfig } from "./types";
 export const MENU_CONFIG: MenuConfig = {
   // BRANDING GENERAL
   branding: {
-    restaurantName: "Cevichería Oasis del Pacífico",
-    slogan: "El mejor sabor del mar",
-    logoUrl: "/logo.png", // Enlace a tu logo
+    restaurantName: "Parkos Chicken",
+    slogan: "Pollería • Chifa",
+    logoUrl: "", // Enlace a tu logo
     coverImage: "/hero_banner.png", // Imagen de fondo inicial (hero)
     socials: {
       instagram: "",
@@ -21,13 +21,13 @@ export const MENU_CONFIG: MenuConfig = {
 
   // PALETA DE COLORES Y DISEÑO
   theme: {
-    primaryColor: "#0EA5E9",       // Color celeste/sky blue
-    secondaryColor: "#F9C74F",     // Color amarillo sunset
-    bgColor: "#E0F7FF",            // Fondo celeste claro marino
-    cardBgColor: "#ffffff",        // Fondo de tarjeta blanco para contraste limpio
-    textColor: "#0F172A",          // Texto oscuro para alta legibilidad
-    textMutedColor: "#475569",     // Texto secundario slate
-    borderRadius: "16px",          // Redondeado de bordes para elementos y tarjetas
+    primaryColor: "#FF7A00",       // Color naranja
+    secondaryColor: "#FF007A",     // Color rosa
+    bgColor: "#111111",            // Fondo oscuro
+    cardBgColor: "#050505",        // Tarjetas oscuras
+    textColor: "#FFFFFF",          // Texto blanco
+    textMutedColor: "#A3A3A3",     // Texto secundario gris
+    borderRadius: "12px",          // Redondeado de bordes
     fontFamily: "'Poppins', sans-serif" // Tipografía desde Google Fonts
   },
 
